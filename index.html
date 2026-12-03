@@ -422,5 +422,25 @@
     })();
   </script>
 
+<style>
+/* подгонка под экран ноутбука (100%) */
+@media (min-width:981px) and (max-height:960px){
+html body #works,html body #prices,html body #book,html body #contacts{padding-top:72px;padding-bottom:4vh}
+/* работы: пять в ряд, по два ряда на экран */
+html body #works .works-grid{grid-template-columns:repeat(5,minmax(0,1fr));max-width:calc(5 * 39vh + 48px);margin-left:auto;margin-right:auto}
+/* цены */
+html body #prices .tabs{margin-bottom:1.6vh}
+html body #prices .row{padding-top:1.2vh;padding-bottom:1.2vh}
+/* запись */
+html body #book .book-in{grid-template-columns:1fr 1.15fr}
+html body #book .book-form{grid-template-columns:1fr 1fr;align-content:center;gap:1.2vh 14px;padding:2.4vh 22px}
+html body #book .book-form label{gap:2px;font-size:14px}
+html body #book .book-form input,html body #book .book-form select,html body #book .book-form textarea{padding-top:.5rem;padding-bottom:.5rem}
+html body #book .book-form textarea{min-height:56px;height:9vh}
+html body #book .book-form>label:nth-of-type(4),html body #book .book-form .two,html body #book .book-form>button,html body #book .book-form .status,html body #book .book-form .draft{grid-column:1/-1}
+/* контакты */
+html body #contacts .map svg{aspect-ratio:auto;height:46vh}
+}
+</style>
 </body>
 </html>
